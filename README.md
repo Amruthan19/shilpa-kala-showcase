@@ -256,7 +256,7 @@ service cloud.firestore {
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourrepo/shilpa-kala-showcase.git
+   git clone https://github.com/Amruthan19/shilpa-kala-showcase.git
    cd shilpa-kala-showcase
    ```
 
